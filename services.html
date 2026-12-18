@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Car Detailing Services & Pricing Naples FL | Driven to Detail</title>
+  <meta name="description" content="Compare Driven to Detail mobile car detailing packages in Naples, FL and surrounding areas. Interior and full details, ceramic coating and paint correction." />
+  <meta name="robots" content="index, follow" />
+  <!-- TODO: Add the canonical services URL for the confirmed client domain. -->
+
+  <meta property="og:title" content="Car Detailing Services & Pricing Naples FL | Driven to Detail" />
+  <meta property="og:description" content="Compare mobile detailing packages, interior detailing, ceramic coating and paint correction in Naples, FL." />
+  <meta property="og:type" content="website" />
+  <!-- TODO: Add the absolute og:url and og:image URL on the confirmed client domain. The image is images/naplesfloridamobiledetailing.png. -->
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "Driven to Detail Detailing Services & Pricing",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Interior Detailing Naples FL",
+        "description": "Interior-only detailing starting at $199."
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Reset Full Detail Package",
+        "description": "Full interior and exterior mobile detailing starting at $269."
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Deluxe Detailing Package",
+        "description": "Full detailing with paint decontamination, clay bar and ceramic wax starting at $349."
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "Paint Correction & Ceramic Coating Naples FL",
+        "description": "Paint correction and ceramic coating options for long-term paint improvement and protection."
+      }
+    ]
+  }
+  </script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --red: #e63946;
+      --red-hot: #ff2d3b;
+      --gold: #f5c518;
+      --dark: #0a0a0b;
+      --dark2: #111114;
+      --dark3: #18181c;
+      --white: #ffffff;
+      --white80: rgba(255,255,255,0.8);
+      --white60: rgba(255,255,255,0.6);
+      --white40: rgba(255,255,255,0.4);
+      --white12: rgba(255,255,255,0.12);
+      --white06: rgba(255,255,255,0.06);
+    }
+
+    *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--dark);
+      color: var(--white);
+      overflow-x: hidden;
+    }
+
+    a { text-decoration: none; color: inherit; }
+
+    /* ── NAV ── */
+    .nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      padding: 18px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: background .3s, backdrop-filter .3s;
+    }
+
+    .nav.scrolled {
+      background: rgba(10,10,11,0.95);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--white12);
+    }
+
+    .nav-logo {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.6rem;
+      letter-spacing: 2px;
+    }
+    .nav-logo span { color: var(--red); }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    .nav-links a { color: var(--white80); transition: color .2s; }
+    .nav-links a:hover,
+    .nav-links a.active { color: var(--white); }
+    .nav-links a.active { border-bottom: 2px solid var(--red); padding-bottom: 2px; }
+
+    .dropdown { position: relative; }
+    .dropdown::after {
+      content: "";
+      position: absolute;
+      top: 100%;
+      left: 0;
+      width: 100%;
+      height: 12px;
+    }
+    .dropdown-menu {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      background: rgba(10,10,11,0.98);
+      border: 1px solid var(--white12);
+      border-radius: 12px;
+      min-width: 240px;
+      padding: 10px 0;
+      list-style: none;
+      z-index: 999;
+    }
+    .dropdown:hover .dropdown-menu { display: block; }
+    .dropdown-menu li a {
+      display: block;
+      padding: 10px 18px;
+      color: var(--white80);
+      font-size: 0.85rem;
+      white-space: nowrap;
+      border-bottom: none;
+    }
+    .dropdown-menu li a:hover { background: var(--white06); color: var(--red); }
+
+    .nav-cta {
+      background: var(--red);
+      color: #fff;
+      padding: 0.55rem 1.3rem;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      transition: background .2s, transform .2s;
+    }
+    .nav-cta:hover { background: var(--red-hot); transform: translateY(-1px); }
+
+    .nav-toggle {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 4px;
+    }
+    .nav-toggle span {
+      width: 24px; height: 2px;
+      background: #fff;
+      border-radius: 2px;
+      display: block;
+      transition: .25s ease;
+    }
+    .nav.open .nav-toggle span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .nav.open .nav-toggle span:nth-child(2) { opacity: 0; }
+    .nav.open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(10,10,11,0.98);
+      z-index: 99;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2rem;
+      overflow-y: auto;
+      padding: 3rem 1.5rem;
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 2.4rem;
+      letter-spacing: 2px;
+      color: var(--white80);
+      transition: color .2s;
+    }
+    .mobile-menu a:hover { color: var(--red); }
+    .mobile-menu .mob-cta {
+      background: var(--red);
+      color: #fff;
+      padding: 1rem 2.5rem;
+      border-radius: 999px;
+      font-size: 1.1rem;
+    }
+    .mobile-submenu { display: flex; flex-direction: column; align-items: center; gap: 1.1rem; }
+    .mobile-submenu a { font-family: 'DM Sans', sans-serif; font-size: 1.1rem; letter-spacing: 0.5px; color: var(--white60); font-weight: 600; }
+    .mobile-submenu a:hover { color: var(--red); }
+    .mobile-section-label { font-size: 0.75rem; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--white40); margin-top: -0.6rem; }
+
+    /* ── HERO ── */
+    .hero {
+      position: relative;
+      min-height: clamp(540px, 74vh, 760px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 110px 0 65px;
+      overflow: hidden;
+      isolation: isolate;
+      background: var(--dark);
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background: url('images/naplesfloridamobiledetailing.png') center 64% / cover no-repeat;
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(0deg, var(--dark) 0%, rgba(10,10,11,0.08) 23%, transparent 68%, rgba(10,10,11,0.68) 100%),
+        linear-gradient(90deg, rgba(10,10,11,0.92) 0%, rgba(10,10,11,0.78) 24%, rgba(10,10,11,0.19) 58%, rgba(10,10,11,0.08) 100%);
+      pointer-events: none;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 1360px;
+      text-align: left;
+      padding: 0 clamp(26px, 6vw, 96px);
+      animation: fadeUp .9s ease both;
+    }
+
+    @keyframes fadeUp {
+      from { opacity:0; transform: translateY(24px); }
+      to   { opacity:1; transform: translateY(0); }
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--white06);
+      border: 1px solid var(--white12);
+      padding: 6px 16px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 1.2rem;
+      backdrop-filter: blur(10px);
+      animation: fadeUp .9s .1s ease both;
+    }
+
+    .hero h1 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(3.25rem, 6vw, 5.7rem);
+      line-height: 0.95;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 1rem;
+      animation: fadeUp .9s .2s ease both;
+    }
+
+    .hero h1 em { font-style: normal; color: var(--red); }
+
+    .hero p {
+      font-size: clamp(0.95rem, 2vw, 1.15rem);
+      color: rgba(255,255,255,0.92);
+      max-width: 430px;
+      margin: 0;
+      line-height: 1.6;
+      animation: fadeUp .9s .3s ease both;
+    }
+
+    /* ── PACKAGES ── */
+    .packages-wrap {
+      scroll-margin-top: 80px;
+      max-width: 1140px;
+      position: relative;
+      z-index: 3;
+      margin: -2rem auto 0;
+      padding: 0 1.5rem 6rem;
+    }
+
+    .packages-header {
+      text-align: center;
+      margin-bottom: 3.5rem;
+    }
+
+    .section-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--red);
+      margin-bottom: 0.8rem;
+    }
+
+    .section-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(2.4rem, 5vw, 3.8rem);
+      letter-spacing: 1px;
+      line-height: 1;
+      margin-bottom: 0.8rem;
+    }
+
+    .section-sub {
+      color: var(--white40);
+      font-size: 1rem;
+      max-width: 520px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+
+    /* ── SERVICE CARDS GRID ── */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+
+    .service-card {
+      background: var(--dark2);
+      border: 1px solid var(--white12);
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+      position: relative;
+    }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(255,255,255,0.2);
+      box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+    }
+
+    /* Featured card */
+    .service-card.featured {
+      border-color: rgba(230,57,70,0.45);
+      box-shadow: 0 0 0 1px rgba(230,57,70,0.2);
+    }
+
+    .service-card.featured:hover {
+      border-color: rgba(230,57,70,0.7);
+    }
+
+    /* Gold card */
+    .service-card.premium {
+      border-color: rgba(245,197,24,0.4);
+      box-shadow: 0 0 0 1px rgba(245,197,24,0.15);
+    }
+
+    /* ── CARD TOP BAR (replaces image) ── */
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding: 1.5rem 1.4rem 1.2rem;
+      border-bottom: 1px solid var(--white12);
+      flex-wrap: wrap;
+    }
+
+    .card-tag {
+      background: var(--white06);
+      border: 1px solid var(--white12);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: var(--white80);
+      white-space: nowrap;
+    }
+
+    .card-tag.tag-red {
+      background: rgba(230,57,70,0.16);
+      border-color: rgba(230,57,70,0.45);
+      color: #ff8992;
+    }
+
+    .card-tag.tag-gold {
+      background: rgba(245,197,24,0.14);
+      border-color: rgba(245,197,24,0.4);
+      color: var(--gold);
+    }
+
+    .card-price {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--white);
+      letter-spacing: 0.2px;
+      white-space: nowrap;
+    }
+
+    /* ── CARD BODY ── */
+    .card-body {
+      padding: 1.4rem 1.4rem 1.5rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 1rem;
+    }
+
+    .card-name {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.6rem;
+      letter-spacing: 1px;
+      line-height: 1;
+    }
+
+  .card-desc {
+  font-size: 0.88rem;
+  color: var(--white40);
+  line-height: 1.55;
+  margin-top:  0.3rem;
+}
+
+    /* divider */
+    .card-divider {
+      height: 1px;
+      background: var(--white12);
+    }
+
+    .card-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+      flex: 1;
+    }
+
+    .card-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.6rem;
+      font-size: 0.88rem;
+      color: var(--white80);
+      line-height: 1.45;
+    }
+
+    .card-list li .check {
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: rgba(230,57,70,0.15);
+      border: 1px solid rgba(230,57,70,0.35);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .card-list li .check svg {
+      width: 8px; height: 8px;
+      stroke: var(--red);
+      fill: none;
+      stroke-width: 3;
+    }
+
+    .card-list li.inherit-item .check {
+      background: rgba(255,255,255,0.06);
+      border-color: var(--white12);
+    }
+    .card-list li.inherit-item .check svg { stroke: var(--white40); }
+    .card-list li.inherit-item { color: var(--white40); }
+
+    /* CTA */
+    .card-cta {
+      margin-top: auto;
+    }
+
+    .btn-book {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 0.9rem 1.2rem;
+      background: var(--red);
+      color: #fff;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      letter-spacing: 0.3px;
+      transition: background .2s, transform .2s, box-shadow .2s;
+      box-shadow: 0 6px 20px rgba(230,57,70,0.35);
+    }
+    .btn-book:hover {
+      background: var(--red-hot);
+      transform: translateY(-1px);
+      box-shadow: 0 10px 28px rgba(230,57,70,0.5);
+    }
+
+    .btn-book.btn-outline {
+      background: var(--white06);
+      border: 1px solid var(--white12);
+      box-shadow: none;
+    }
+    .btn-book.btn-outline:hover {
+      background: var(--white12);
+      box-shadow: none;
+    }
+
+    /* ── POPULAR BADGE ── */
+    .popular-badge {
+      position: absolute;
+      top: -1px; right: 20px;
+      background: var(--red);
+      color: #fff;
+      font-size: 0.7rem;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      padding: 5px 14px;
+      border-radius: 0 0 10px 10px;
+      z-index: 3;
+    }
+
+    /* ── NOTE BAR ── */
+    .note-bar {
+      margin-top: 2.5rem;
+      background: var(--dark2);
+      border: 1px solid var(--white12);
+      border-radius: 16px;
+      padding: 1.2rem 1.6rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+      text-align: center;
+      flex-wrap: wrap;
+    }
+
+    .note-bar p {
+      font-size: 0.9rem;
+      color: var(--white60);
+      line-height: 1.6;
+    }
+
+    .note-bar strong { color: var(--white); }
+
+    .note-bar a {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--red);
+      color: #fff;
+      padding: 0.55rem 1.2rem;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.88rem;
+      transition: background .2s;
+      white-space: nowrap;
+    }
+    .note-bar a:hover { background: var(--red-hot); }
+
+    .service-learn-link {
+      display: inline-block;
+      margin-top: 0.8rem;
+      color: var(--white60);
+      font-size: 0.82rem;
+      font-weight: 700;
+      transition: color .2s, transform .2s;
+    }
+
+    .service-learn-link:hover {
+      color: var(--red);
+      transform: translateX(3px);
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--dark2);
+      border-top: 1px solid var(--white12);
+      padding: 2.5rem 2rem;
+      font-size: 0.85rem;
+      color: var(--white40);
+    }
+
+    .footer-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    footer a { color: var(--white40); transition: color .2s; }
+    footer a:hover { color: var(--white); }
+
+    .footer-brand {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.2rem;
+      letter-spacing: 2px;
+      color: var(--white);
+    }
+    .footer-brand span { color: var(--red); }
+
+    .footer-links { display: flex; gap: 1.5rem; flex-wrap: wrap; }
+
+    .footer-bottom {
+      max-width: 1100px;
+      margin: 1.2rem auto 0;
+      padding-top: 1rem;
+      border-top: 1px solid var(--white06);
+      font-size: 0.78rem;
+      color: var(--white40);
+      text-align: center;
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      .services-grid { grid-template-columns: repeat(2, 1fr); }
+      .nav-links, .nav-cta { display: none; }
+      .nav-toggle { display: flex; }
+    }
+
+    @media (max-width: 768px) {
+      .nav { background: rgba(10,10,11,0.95); }
+      .hero {
+        display: block;
+        min-height: 0;
+        padding: calc(64px + 54vw) 0 36px;
+      }
+      .hero-bg {
+        inset: 64px 0 auto;
+        height: 56.25vw;
+        background-size: cover;
+        background-position: center;
+      }
+      .hero-overlay {
+        background: linear-gradient(to bottom,
+          transparent 0,
+          transparent calc(64px + 42vw),
+          var(--dark) calc(64px + 56.25vw));
+      }
+      .hero-content {
+        text-align: center;
+        padding: 24px 20px 0;
+      }
+      .hero h1 { font-size: clamp(2.8rem, 9vw, 4.5rem); }
+      .hero p { max-width: 500px; margin: 0 auto; }
+      .hero-badge { margin-bottom: 0.9rem; }
+      .packages-wrap { margin: 0 auto; padding-top: 0.75rem; }
+      .nav-links, .nav-cta { display: none; }
+      .nav-toggle { display: flex; }
+      footer .footer-inner { flex-direction: column; text-align: center; }
+    }
+
+    @media (max-width: 560px) {
+      .services-grid { grid-template-columns: 1fr; }
+      .packages-wrap { margin: 0 auto; padding: 0.75rem 1rem 4rem; }
+      .packages-header { margin-bottom: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TODO: Insert the client's own LeadConnector chat widget here. -->
+
+  <!-- NAV -->
+  <nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
+    <a href="/" class="nav-logo">Driven to <span>Detail</span></a>
+
+    <ul class="nav-links">
+      <li><a href="/">Home</a></li>
+
+      <li class="dropdown">
+        <a href="services.html" class="active">Services ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="services.html">All Services &amp; Pricing</a></li>
+          <li><a href="interior-detailing-naples-fl.html">Interior Detailing</a></li>
+          <li><a href="ceramic-coating-naples-fl.html">Ceramic Coating</a></li>
+          <li><a href="paint-correction-naples-fl.html">Paint Correction</a></li>
+          <li><a href="paint-correction-ceramic-coating-naples-fl.html">Correction &amp; Coating Packages</a></li>
+        </ul>
+      </li>
+
+      <li class="dropdown">
+        <a href="service-areas.html">Service Areas ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="mobile-detailing-naples-fl.html">Naples</a></li>
+          <li><a href="mobile-detailing-north-naples-fl.html">North Naples</a></li>
+          <li><a href="mobile-detailing-pelican-bay-fl.html">Pelican Bay</a></li>
+          <li><a href="mobile-detailing-bonita-springs-fl.html">Bonita Springs</a></li>
+          <li><a href="mobile-detailing-golden-gate-fl.html">Golden Gate</a></li>
+          <li><a href="mobile-detailing-east-naples-fl.html">East Naples</a></li>
+          <li><a href="mobile-detailing-marco-island-fl.html">Marco Island</a></li>
+          <li><a href="mobile-detailing-lely-fl.html">Lely</a></li>
+          <li><a href="mobile-detailing-naples-park-fl.html">Naples Park</a></li>
+        </ul>
+      </li>
+
+      <li><a href="about.html">About</a></li>
+    </ul>
+
+    <a href="#packages" class="nav-cta">View Packages</a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Mobile menu">
+    <a href="/">Home</a>
+
+    <div class="mobile-section-label">Services</div>
+    <div class="mobile-submenu">
+      <a href="services.html">All Services &amp; Pricing</a>
+      <a href="interior-detailing-naples-fl.html">Interior Detailing</a>
+      <a href="ceramic-coating-naples-fl.html">Ceramic Coating</a>
+      <a href="paint-correction-naples-fl.html">Paint Correction</a>
+      <a href="paint-correction-ceramic-coating-naples-fl.html">Correction &amp; Coating Packages</a>
+    </div>
+
+    <div class="mobile-section-label">Service Areas</div>
+    <div class="mobile-submenu">
+      <a href="mobile-detailing-naples-fl.html">Naples</a>
+      <a href="mobile-detailing-north-naples-fl.html">North Naples</a>
+      <a href="mobile-detailing-pelican-bay-fl.html">Pelican Bay</a>
+      <a href="mobile-detailing-bonita-springs-fl.html">Bonita Springs</a>
+      <a href="mobile-detailing-golden-gate-fl.html">Golden Gate</a>
+      <a href="mobile-detailing-east-naples-fl.html">East Naples</a>
+      <a href="mobile-detailing-marco-island-fl.html">Marco Island</a>
+      <a href="mobile-detailing-lely-fl.html">Lely</a>
+      <a href="mobile-detailing-naples-park-fl.html">Naples Park</a>
+    </div>
+
+    <a href="about.html">About</a>
+    <a href="#packages" class="mob-cta">View Packages →</a>
+  </div>
+
+  <!-- HERO -->
+  <header class="hero" role="banner">
+    <div class="hero-bg" role="img" aria-label="Professional mobile car detailing Naples FL"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge">Naples, FL · Mobile Detailing</div>
+      <h1>Our <em>Packages</em><br>& Pricing</h1>
+    </div>
+  </header>
+
+  <!-- PACKAGES: Template prices ($199, $269, $349) and package inclusions must be confirmed with Driven to Detail before launch. -->
+  <main class="packages-wrap" id="packages">
+    <div class="services-grid">
+
+      <!-- INTERIOR DETAIL -->
+      <article class="service-card">
+        <div class="card-top">
+          <span class="card-tag">Interior Only</span>
+          <span class="card-price">From $199</span>
+        </div>
+        <div class="card-body">
+          <div>
+            <div class="card-name">Interior Detail</div>
+            <div class="card-desc">A deep clean for the inside of your vehicle — perfect if the outside is already in good shape.</div>
+            <a class="service-learn-link" href="interior-detailing-naples-fl.html">Learn about Interior Detailing in Naples →</a>
+          </div>
+          <div class="card-divider"></div>
+          <ul class="card-list" aria-label="Interior Detail package includes">
+            <li><span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Full interior vacuum</li>
+            <li><span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Interior air blowout</li>
+            <li><span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Interior Shampoo</li>
+            <li><span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Dash, cup holders & plastic trim</li>
+            <li><span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Leather & vinyl cleaned</li>
+            <li><span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Windows cleaned (interior)</li>
+            <li><span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Floor mats cleaned</li>
+          </ul>
+          <div class="card-cta">
+            <a href="interior.html" class="btn-book" aria-label="Book Interior Detail Package">
+              Book Now
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- RESET -->
+      <article class="service-card featured">
+        <div class="popular-badge">Recommended</div>
+        <div class="card-top">
+          <span class="card-tag tag-red">Recommended</span>
+          <span class="card-price">From $269</span>
+        </div>
+        <div class="card-body">
+          <div>
+            <div class="card-name">Reset Package</div>
+            <div class="card-desc">A complete choice — a full interior and exterior reset to get your car looking clean and refreshed.</div>
+          </div>
+          <div class="card-divider"></div>
+          <ul class="card-list" aria-label="Reset package includes">
+            <li><span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Interior Air Blowout</li>
+            <li><span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Interior Shampoo</li>
+            <li><span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Dash, cup holders & plastic trim</li>
+            <li><span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Deep Vacuum</li>
+            <li><span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Windows Cleaned</li>
+            <li><span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Exterior Foam Bath & Hand Wash</li>
+            <li><span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Wheels & Tires Deep Cleaned</li>
+            <li><span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Tire Shine</li>
+          </ul>
+          <div class="card-cta">
+            <a href="reset.html" class="btn-book" aria-label="Book Reset Package">
+              Book Now
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- DELUXE -->
+      <article class="service-card">
+        <div class="card-top">
+          <span class="card-tag tag-gold">Best Value</span>
+          <span class="card-price">From $349</span>
+        </div>
+        <div class="card-body">
+          <div>
+            <div class="card-name">Deluxe Package</div>
+            <div class="card-desc">Deep decontamination and ceramic wax for a gloss that lasts.</div>
+          </div>
+          <div class="card-divider"></div>
+          <ul class="card-list" aria-label="Deluxe package includes">
+            <li class="inherit-item"><span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Everything in Reset +</li>
+            <li><span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Paint decontamination</li>
+            <li><span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Claybar treatment</li>
+            <li><span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Buff-on ceramic wax</li>
+            <li><span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Steam cleaning</li>
+          </ul>
+          <div class="card-cta">
+            <a href="deluxe.html" class="btn-book" aria-label="Book Deluxe Package">
+              Book Now
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- PAINT CORRECTION & CERAMIC COATING -->
+      <article class="service-card premium">
+        <div class="card-top">
+          <span class="card-tag tag-gold">Paint Correction & Coating</span>
+          <span class="card-price">4 Options</span>
+        </div>
+        <div class="card-body">
+          <div>
+            <div class="card-name">Paint Correction & Ceramic Coating</div>
+            <div class="card-desc">Remove imperfections or protect your paint long-term — see which option fits your car.</div>
+            <a class="service-learn-link" href="paint-correction-naples-fl.html">Learn about Paint Correction →</a><br>
+            <a class="service-learn-link" href="ceramic-coating-naples-fl.html">Learn about Ceramic Coating →</a>
+          </div>
+          <div class="card-divider"></div>
+          <ul class="card-list" aria-label="Paint correction and ceramic coating overview">
+            <li><span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Removes swirls & light scratches</li>
+            <li><span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Long-term ceramic protection</li>
+            <li><span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Mobile application, done at your location</li>
+            <li><span class="check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Multiple protection levels available</li>
+          </ul>
+          <div class="card-cta">
+            <a href="paint-correction-ceramic-coating-naples-fl.html" class="btn-book btn-outline" aria-label="Learn more about paint correction and ceramic coating">
+              Learn More
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- NOTE BAR -->
+    <div class="note-bar" role="note">
+      <p><strong>Not sure which package is right for you?</strong> Prices vary by vehicle size and condition. Send us a few photos for an exact quote — we'll respond fast.</p>
+      <!-- TODO: Replace the interim About link with the client's confirmed phone or quote form. -->
+      <a href="about.html" aria-label="Contact Driven to Detail for a quote">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.12 2.2 2 2 0 012.11 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.09a16 16 0 006 6l.45-.45a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>
+        Get a Quote
+      </a>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer role="contentinfo">
+    <div class="footer-inner" style="align-items:flex-start;">
+
+      <div>
+        <div class="footer-brand">Driven to <span>Detail</span></div>
+        <div style="max-width:300px;margin-top:.65rem;line-height:1.6;">
+          Mobile car detailing in Naples, FL and surrounding areas, with interior detailing, full detail packages, ceramic coating and paint correction brought to your location.
+        </div>
+      </div>
+
+      <div class="footer-links" style="flex-direction:column;gap:.55rem;">
+        <strong style="color:var(--white80);">Services</strong>
+        <a href="services.html">Detailing Services &amp; Pricing</a>
+        <a href="interior-detailing-naples-fl.html">Interior Detailing Naples FL</a>
+        <a href="ceramic-coating-naples-fl.html">Ceramic Coating Naples FL</a>
+        <a href="paint-correction-naples-fl.html">Paint Correction Naples FL</a>
+        <a href="paint-correction-ceramic-coating-naples-fl.html">Correction &amp; Coating Packages</a>
+      </div>
+
+      <div class="footer-links" style="flex-direction:column;gap:.55rem;">
+        <strong style="color:var(--white80);">Service Areas</strong>
+        <a href="mobile-detailing-naples-fl.html">Mobile Detailing Naples FL</a>
+        <a href="mobile-detailing-north-naples-fl.html">North Naples</a>
+        <a href="mobile-detailing-pelican-bay-fl.html">Pelican Bay</a>
+        <a href="mobile-detailing-bonita-springs-fl.html">Bonita Springs</a>
+        <a href="mobile-detailing-golden-gate-fl.html">Golden Gate</a>
+        <a href="mobile-detailing-marco-island-fl.html">Marco Island</a>
+      </div>
+
+      <div class="footer-links" style="flex-direction:column;gap:.55rem;">
+        <strong style="color:var(--white80);">Company</strong>
+        <a href="/">Home</a>
+        <a href="about.html">About Driven to Detail</a>
+        <a href="service-areas.html">All Service Areas</a>
+        <a href="privacypolicy.html">Privacy Policy</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      © 2026 Driven to Detail. All rights reserved. Mobile car detailing serving Naples, FL and surrounding areas.
+    </div>
+  </footer>
+
+  <script>
+    // Nav scroll
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 40);
+    });
+
+    // Mobile menu
+    const toggle = document.getElementById('navToggle');
+    const menu = document.getElementById('mobileMenu');
+    toggle.addEventListener('click', () => {
+      const isOpen = nav.classList.toggle('open');
+      menu.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', isOpen);
+    });
+    menu.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => {
+        nav.classList.remove('open');
+        menu.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+  </script>
+</body>
+</html>
